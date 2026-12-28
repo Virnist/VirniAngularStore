@@ -40,9 +40,7 @@
         </div>
       </header>
 
-      <section class="article-body">
-        <p class="lead-text">{{ getContent('text') }}</p>
-      </section>
+      <section class="article-body" [innerHTML]="getFormattedText()"></section>
 
       <!-- Блок тегів -->
       @if (article['tags'] && article['tags'].length > 0) {
