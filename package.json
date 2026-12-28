@@ -3,8 +3,8 @@
   "version": "0.0.0",
   "scripts": {
     "ng": "ng",
-    "start": "node set-env.js && ng serve",
-    "build": "node set-env.js && ng build",
+    "start": "node set-env.js && node scripts/generate-redirects.mjs && ng serve",
+    "build": "node set-env.js && node scripts/generate-redirects.mjs && ng build",
     "build:pages": "node set-env.js && ng build --configuration production --base-href /VirniAngularStore/ && node scripts/generate-seo-pages.js",
     "build:custom-domain": "node set-env.js && ng build --configuration production --base-href / && node scripts/generate-seo-pages.js",
     "build:netlify": "npm run build:custom-domain",
